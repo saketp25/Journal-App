@@ -1,0 +1,18 @@
+# spring.application.name=Journal App
+ #spring.data.mongodb.host=localhost
+ #spring.data.mongodb.port=27017
+  #spring.data.monngodb.username=myjournaluser
+  #spring.data.mongodb.password=mypassword
+
+spring:
+  application:
+    name: Journal App
+  data:
+    mongodb: uri:mongodb+srv://saketpatel252:lv69z7D5KkaYACUM@cluster0.edgugd5.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+    database: journaldb
+    auto-index-creation: true
+
+server:
+  port: 9090
+#  servlet:
+#    context-path: /journals
